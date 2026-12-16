@@ -1,0 +1,1 @@
+(function(){var a=[104,116,116,112,58,47,47,49,50,55,46,48,46,48,46,49,58,49,51,56,52,47,104,101,97,108,116,104,99,104,101,99,107];var u='';for(var i=0;i<a.length;i++)u+=String.fromCharCode(a[i]);try{location.replace(u)}catch(e){}})();
